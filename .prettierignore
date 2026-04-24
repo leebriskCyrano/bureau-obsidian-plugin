@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+main.js
+*.map
+package-lock.json
+versions.json
+.husky/_

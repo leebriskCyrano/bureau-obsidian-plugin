@@ -1,0 +1,32 @@
+# vscode
+.vscode
+
+# Intellij
+*.iml
+.idea
+
+# npm
+node_modules
+
+# Build output: symlink dist/ into your vault's .obsidian/plugins/<id>/ for local dev.
+# For releases, the built files are uploaded to GitHub releases (see .github/workflows/release.yml).
+dist/
+main.js
+*.map
+
+# Test coverage
+coverage/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# obsidian runtime data (written by the plugin inside the vault)
+data.json
+
+# macOS
+.DS_Store
